@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.1.1"
+  version: "5.1.2"
 
 package:
   name: tangods-isara
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/tangods-isara/tangods_isara-${{ version }}.tar.gz
-  sha256: d1252d2b733e1f0c0303000a44db60cf77cd23f22603a7da533bd0cd51ab737c
+  sha256: 9e64fdd57210e3696e2dd1be3ed0c1b17fcc082633ef5544191ae17bfd779e7b
 
 build:
   number: 0
